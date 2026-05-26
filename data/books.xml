@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<books>
+  <book>
+    <title>The Moviegoer</title>
+    <author>Walker Percy</author>
+    <genre>Fiction</genre>
+    <platform>Library</platform>
+    <description>A reflective novel about identity, routine, and searching for meaning.</description>
+  </book>
+  <book>
+    <title>Ready Player One</title>
+    <author>Ernest Cline</author>
+    <genre>Sci-Fi</genre>
+    <platform>Digital Library</platform>
+    <description>A fast-paced science fiction adventure filled with games, pop culture, and virtual worlds.</description>
+  </book>
+  <book>
+    <title>Hidden Figures</title>
+    <author>Margot Lee Shetterly</author>
+    <genre>Nonfiction</genre>
+    <platform>Library</platform>
+    <description>The true story of Black women mathematicians who helped NASA reach space.</description>
+  </book>
+  <book>
+    <title>The Hunger Games</title>
+    <author>Suzanne Collins</author>
+    <genre>Action</genre>
+    <platform>Digital Library</platform>
+    <description>A dystopian action story about survival, rebellion, and sacrifice.</description>
+  </book>
+  <book>
+    <title>And Then There Were None</title>
+    <author>Agatha Christie</author>
+    <genre>Mystery</genre>
+    <platform>Library</platform>
+    <description>A classic mystery where guests on an island are forced to uncover a killer.</description>
+  </book>
+</books>
